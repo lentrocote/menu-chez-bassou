@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chez Bassou - Menu Digital</title>
+  <meta name="description" content="Menu digital premium du restaurant Chez Bassou - La Ferme de Loisirs" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="brand-badge">Menu QR Premium</div>
+      <h1>Chez Bassou</h1>
+      <p class="tagline">La Ferme de Loisirs</p>
+
+      <div class="hero-actions">
+        <a href="tel:+212600000000" class="btn btn-primary">📞 Appeler</a>
+        <a href="#menu" class="btn btn-secondary">🍽 Voir le menu</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="info-bar">
+    <div class="container info-grid">
+      <div class="info-card">
+        <span class="info-icon">📞</span>
+        <div>
+          <h3>Téléphone</h3>
+          <p>+212 6 00 00 00 00</p>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <span class="info-icon">📍</span>
+        <div>
+          <h3>Localisation</h3>
+          <p>Restaurant Chez Bassou</p>
+          <a class="info-link" href="https://maps.google.com" target="_blank" rel="noopener">Ouvrir la localisation</a>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <span class="info-icon">📱</span>
+        <div>
+          <h3>Réseaux sociaux</h3>
+          <p>@chezbassou</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">Instagram</a>
+            <a href="#" aria-label="Facebook">Facebook</a>
+            <a href="#" aria-label="WhatsApp">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="sticky-nav">
+    <div class="container nav-wrapper">
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Rechercher un plat..." />
+      </div>
+
+      <div class="filters" id="categoryFilters">
+        <button class="filter-btn active" data-category="all">Tout</button>
+        <button class="filter-btn" data-category="petitdej">Petit Déj</button>
+        <button class="filter-btn" data-category="salades">Salades</button>
+        <button class="filter-btn" data-category="grillades">Grillades</button>
+        <button class="filter-btn" data-category="pizzas">Pizzas</button>
+        <button class="filter-btn" data-category="burgers">Burgers</button>
+        <button class="filter-btn" data-category="paninis">Paninis</button>
+        <button class="filter-btn" data-category="tajines">Tajines</button>
+        <button class="filter-btn" data-category="boissons">Boissons</button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="menu" class="menu-section">
+    <div class="container">
+      <section class="menu-category fade-section" data-category="petitdej">
+        <div class="section-heading">
+          <h2>Petits Déjeuners</h2>
+          <p>Des formules gourmandes pour bien commencer la journée.</p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card" data-name="Petit déjeuner bassou">
+            <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=1200&q=80" alt="Petit déjeuner Bassou" />
+            <div class="menu-card-content">
+              <div class="menu-top">
+                <h3>Petit Déjeuner Bassou</h3>
+                <span class="price">45 DH</span>
+              </div>
+              <p>Thé ou café, msemen, harcha, beurre, miel, fromage, olives.</p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-name="Petit déjeuner ferme">
+            <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=1200&q=80" alt="Petit déjeuner Ferme" />
+            <div class="menu-card-content">
+              <div class="menu-top">
+                <h3>Petit Déjeuner Ferme</h3>
+                <span class="price">55 DH</span>
+              </div>
+              <p>Œufs, pain maison, amlou, jus d’orange, thé à la menthe.</p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-name="Omelette maison">
+            <img src="https://images.unsplash.com/photo-1510693206972-df098062cb71?auto=format&fit=crop&w=1200&q=80" alt="Omelette maison" />
+            <div class="menu-card-content">
+              <div class="menu-top">
+                <h3>Omelette Maison</h3>
+                <span class="price">30 DH</span>
+              </div>
+              <p>Omelette fraîche servie avec pain et garniture du jour.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="menu-category fade-section" data-category="salades">
+        <div class="section-heading">
+          <h2>Salades</h2>
+          <p>Fraîcheur, équilibre et saveurs authentiques.</p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card" data-name="Salade marocaine">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1200&q=80" alt="Salade marocaine" />
+            <div class="menu-card-content">
+              <div class="menu-top">
+                <h3>Salade Marocaine</h3>
+                <span class="price">25 DH</span>
+              </div>
+              <p>Tomates, concombres, oignons, huile d’olive et citron.</p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-name="Salade césar">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=80" alt="Salade César" />
+            <div class="menu-card-content">
+              <div class="menu-top">
+                <h3>Salade César</h3>
+                <span class="price">45 DH</span>
+              </div>
+              <p>Laitue croquante, poulet, parmesan, croûtons et sauce césar.</p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-name="Salade thon">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1200&q=80" alt="Salade au thon" />
+            <div class="menu-card-content">
+              <div class="menu-top">
+                <h3>Salade Thon</h3>
+                <span class="price">40 DH</span>
+              </div>
+              <p>Salade fraîche garnie de thon, légumes et sauce légère.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="menu-category fade-section" data-category="grillades">
+        <div class="section-heading">
+          <h2>Grillades</h2>
+          <p>Viandes grillées au feu, servies selon le poids.</p>
+        </div>
+
+        <div class="grillades-table-wrapper">
+          <table class="grillades-table">
+            <thead>
+              <tr>
+                <th>Grillade</th>
+                <th>1 Kg</th>
+                <th>0.5 Kg</th>
+                <th>0.25 Kg</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-name="Brochettes de boeuf">
+                <td>Brochettes de Bœuf</td>
+                <td>220 DH</td>
+                <td>110 DH</td>
+                <td>55 DH</td>
+              </tr>
+              <tr data-name="Côtelettes d'agneau">
+                <td>Côtelettes d’Agneau</td>
+                <td>260 DH</td>
+                <td>130 DH</td>
+                <td>65 DH</td>
+              </tr>
+              <tr data-name="Merguez maison">
+                <td>Merguez Maison</td>
+                <td>180 DH</td>
+                <td>90 DH</td>
+                <td>45 DH</td>
+              </tr>
+              <tr data-name="Poulet grille">
+                <td>Poulet Grillé</td>
+                <td>140 DH</td>
+                <td>70 DH</td>
+                <td>35 DH</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="menu-category fade-section" data-category="pizzas">
+        <div class="section-heading">
+          <h2>Pizzas</h2>
+          <p>Des recettes généreuses, croustillantes et savoureuses.</p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card" data-name="Pizza margherita">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1200&q=80" alt="Pizza Margherita" />
+            <div class="menu-card-content">
+              <div class="menu-top">
+                <h3>Pizza Margherita</h3>
+                <span class="price">45 DH</span>
+              </div>
+              <p>Sauce tomate, mozzarella et basilic frais.</p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-name="Pizza fruits de mer">
+            <img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65?auto=format&fit=crop&w=1200&q=80" alt="Pizza Fruits de Mer" />
+            <div class="menu-card-content">
+              <div class="menu-top">
+                <h3>Pizza Fruits de Mer</h3>
+                <span class="price">75 DH</span>
+              </div>
+              <p>Fruits de mer, mozzarella, sauce tomate et herbes.</p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-name="Pizza viande hachée">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1200&q=80" alt="Pizza viande hachée" />
+            <div class="menu-card-content">
+              <div class="menu-top">
+                <h3>Pizza Viande Hachée</h3>
+                <span class="price">60 DH</span>
+              </div>
+              <p>Viande hachée, fromage, sauce tomate et oignons.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="menu-category fade-section" data-category="burgers">
+        <div class="section-heading">
+          <h2>Burgers</h2>
+          <p>Des burgers généreux servis avec frites.</p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card" data-name="Cheeseburger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=80" alt="Cheeseburger" />
+            <div class="menu-card-content">
+              <div class="menu-top">
+                <h3>Cheeseburger</h3>
+                <span class="price">55 DH</span>
+              </div>
+              <p>Steak haché, cheddar, salade, tomate, sauce maison.</p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-name="Burger poulet croustillant">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1200&q=80" alt="Burger poulet croustillant" />
+            <div class="menu-card-content">
+              <div class="menu-top">
+                <h3>Burger Poulet Croustillant</h3>
+                <span class="price">60 DH</span>
+              </div>
+              <p>Poulet pané, fromage, crudités et sauce spéciale.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="menu-category fade-section" data-category="paninis">
+        <div class="section-heading">
+          <h2>Paninis</h2>
+          <p>Le snack chaud parfait à toute heure.</p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card" data-name="Panini poulet">
+            <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=1200&q=80" alt="Panini poulet" />
+            <div class="menu-card-content">
+              <div class="menu-top">
+                <h3>Panini Poulet</h3>
+                <span class="price">40 DH</span>
+              </div>
+              <p>Poulet, fromage fondu, légumes grillés et sauce.</p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-name="Panini viande hachée">
+            <img src="https://images.unsplash.com/photo-1539252554453-80ab65ce3586?auto=format&fit=crop&w=1200&q=80" alt="Panini viande hachée" />
+            <div class="menu-card-content">
+              <div class="menu-top">
+                <h3>Panini Viande Hachée</h3>
+                <span class="price">45 DH</span>
+              </div>
+              <p>Viande hachée, fromage, oignons et sauce maison.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="menu-category fade-section" data-category="tajines">
+        <div class="section-heading">
+          <h2>Tajines</h2>
+          <p>Le goût traditionnel marocain dans toute sa richesse.</p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card" data-name="Tajine poulet citron olives">
+            <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1200&q=80" alt="Tajine poulet citron olives" />
+            <div class="menu-card-content">
+              <div class="menu-top">
+                <h3>Tajine Poulet Citron Olives</h3>
+                <span class="price">70 DH</span>
+              </div>
+              <p>Poulet mijoté, citron confit, olives et épices marocaines.</p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-name="Tajine viande pruneaux">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80" alt="Tajine viande pruneaux" />
+            <div class="menu-card-content">
+              <div class="menu-top">
+                <h3>Tajine Viande Pruneaux</h3>
+                <span class="price">85 DH</span>
+              </div>
+              <p>Viande tendre, pruneaux, amandes et sauce parfumée.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="menu-category fade-section" data-category="boissons">
+        <div class="section-heading">
+          <h2>Boissons</h2>
+          <p>Chaudes, fraîches ou fruitées selon vos envies.</p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card" data-name="Café noir">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80" alt="Café noir" />
+            <div class="menu-card-content">
+              <div class="menu-top">
+                <h3>Café Noir</h3>
+                <span class="price">15 DH</span>
+              </div>
+              <p>Un café intense et aromatique.</p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-name="The a la menthe">
+            <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=1200&q=80" alt="Thé à la menthe" />
+            <div class="menu-card-content">
+              <div class="menu-top">
+                <h3>Thé à la Menthe</h3>
+                <span class="price">20 DH</span>
+              </div>
+              <p>Thé marocain traditionnel, parfumé et généreux.</p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-name="Jus d orange">
+            <img src="https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=1200&q=80" alt="Jus d'orange" />
+            <div class="menu-card-content">
+              <div class="menu-top">
+                <h3>Jus d’Orange</h3>
+                <span class="price">20 DH</span>
+              </div>
+              <p>Jus pressé frais et vitaminé.</p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-name="Soda">
+            <img src="https://images.unsplash.com/photo-1622484212850-eb596d769edc?auto=format&fit=crop&w=1200&q=80" alt="Soda" />
+            <div class="menu-card-content">
+              <div class="menu-top">
+                <h3>Soda</h3>
+                <span class="price">15 DH</span>
+              </div>
+              <p>Boisson gazeuse fraîche au choix.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="empty-state hidden" id="emptyState">
+        <h3>Aucun plat trouvé</h3>
+        <p>Essaie un autre mot-clé ou une autre catégorie.</p>
+      </section>
+    </div>
+  </main>
+
+  <a
+    href="https://wa.me/212600000000?text=Bonjour%20Chez%20Bassou%2C%20je%20souhaite%20passer%20une%20commande."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener"
+    aria-label="Commander sur WhatsApp"
+  >
+    WhatsApp
+  </a>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Chez Bassou — Menu Digital Premium</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
